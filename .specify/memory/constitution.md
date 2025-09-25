@@ -1,50 +1,67 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+
+<!--
+Sync Impact Report
+Version change: 1.0.0 → 1.1.0
+Modified principles: All (template replaced with concrete principles)
+Added sections: None
+Removed sections: None
+Templates requiring updates:
+✅ .specify/templates/plan-template.md
+✅ .specify/templates/spec-template.md
+✅ .specify/templates/tasks-template.md
+⚠ .specify/templates/commands/*.md (no files found)
+⚠ README.md (not found)
+⚠ docs/quickstart.md (not found)
+Follow-up TODOs:
+- TODO(PROJECT_NAME): Project name not specified, please update.
+- TODO(RATIFICATION_DATE): Original ratification date unknown, please update.
+-->
+
+# [TODO(PROJECT_NAME): Project name not specified, please update.] Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Code Quality
+All code MUST adhere to clear, consistent style guides and include meaningful documentation. Code reviews are mandatory for all changes. Linting and static analysis tools MUST be used to enforce standards. No code is merged without passing all quality gates.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+**Rationale:** High code quality reduces defects, improves maintainability, and enables onboarding.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Testing Discipline
+All features and bug fixes MUST be accompanied by automated tests. Test-Driven Development (TDD) is strongly encouraged. Tests MUST cover edge cases and failure modes. No code is merged unless all tests pass in CI.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+**Rationale:** Rigorous testing ensures reliability, prevents regressions, and builds user trust.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### User Experience Consistency
+User interfaces and APIs MUST provide a consistent, predictable experience. All user-facing changes require usability review. Accessibility and internationalization MUST be considered in every release.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+**Rationale:** Consistency and accessibility drive user satisfaction and reduce support burden.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### Performance Requirements
+Performance targets MUST be defined for all major features. Code changes MUST not introduce regressions against established benchmarks. Performance testing is required for critical paths. Resource usage (CPU, memory) MUST be monitored and optimized.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+**Rationale:** Meeting performance goals ensures scalability and a positive user experience.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Additional Constraints
+
+
+### Technology Stack
+
+The project uses the following technology stack:
+- **Language:** TypeScript
+- **Framework:** Next.JS
+- **Frontend:** React@latest
+- **Database:** Supabase (hosted Postgres)
+- **Testing:** Jest, Playwright
+- **CI/CD:** GitHub Actions
+
+All dependencies MUST be actively maintained and reviewed for security. Sensitive data MUST be protected according to industry best practices. Deployment processes MUST be automated and reproducible.
+
+## Development Workflow
+
+All work MUST follow a documented branching strategy. Pull requests require at least one approval. All changes MUST be traceable to a specification or bug report. Releases MUST be versioned according to semantic versioning.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other project practices. Amendments require documentation, team approval, and a migration plan. All PRs and reviews MUST verify compliance with these principles. Complexity must be justified. Use runtime guidance files for development best practices.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.1.0 | **Ratified**: [TODO(RATIFICATION_DATE): Original ratification date unknown, please update.] | **Last Amended**: 2025-09-25

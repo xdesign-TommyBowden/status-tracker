@@ -1,0 +1,104 @@
+/* Chic, modern, beautiful table styling */
+/* Chic, modern, beautiful table styling */
+
+.table {
+  width: 70vw;
+  max-width: 900px;
+  min-width: 420px;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 6px 32px 0 rgba(60, 72, 88, 0.10), 0 1.5px 6px 0 rgba(60, 72, 88, 0.08);
+  overflow: hidden;
+  margin: 2.5rem auto 0 auto;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  font-size: 1.08rem;
+  letter-spacing: 0.01em;
+}
+
+.table th, .table td {
+  padding: 1.1rem 1.5rem;
+  text-align: left;
+  transition: background 0.2s;
+}
+
+.table th {
+  background: linear-gradient(90deg, #f8fafc 60%, #f1f5f9 100%);
+  font-family: 'Montserrat', 'Inter', 'Segoe UI', Arial, sans-serif;
+  font-weight: 800;
+  color: #1e293b;
+  border-bottom: 2px solid #e0e7ef;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 1.13rem;
+}
+
+.table tr {
+  border-radius: 12px;
+  box-shadow: 0 1px 0 rgba(60, 72, 88, 0.03);
+}
+
+.table tr:nth-child(even) {
+  background: #f6f8fa;
+}
+
+.table tr:nth-child(odd) {
+  background: #fdfdff;
+}
+
+.table tr:hover {
+  background: linear-gradient(90deg, #e0e7ff 0%, #f1f5f9 100%);
+  box-shadow: 0 2px 12px 0 rgba(60, 72, 88, 0.10);
+  cursor: pointer;
+}
+
+.table td {
+  color: #334155;
+  border-bottom: 1px solid #e0e7ef;
+}
+
+.table td:last-child {
+  font-weight: 600;
+  border-right: none;
+}
+
+.statusCell {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+}
+
+.statusCompleted {
+  display: inline-block;
+  width: 0.9em;
+  height: 0.9em;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 2px #e0fbe6;
+}
+
+.statusInProgress {
+  display: inline-block;
+  width: 0.9em;
+  height: 0.9em;
+  border-radius: 50%;
+  background: #facc15;
+  box-shadow: 0 0 0 2px #fef9c3;
+}
+
+.statusPending {
+  display: inline-block;
+  width: 0.9em;
+  height: 0.9em;
+  border-radius: 50%;
+  background: #cbd5e1;
+  box-shadow: 0 0 0 2px #f1f5f9;
+}
+
+.table th:first-child, .table td:first-child {
+  border-top-left-radius: 18px;
+}
+.table th:last-child, .table td:last-child {
+  border-top-right-radius: 18px;
+}
