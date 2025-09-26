@@ -12,7 +12,7 @@
   box-shadow: 0 6px 32px 0 rgba(60, 72, 88, 0.10), 0 1.5px 6px 0 rgba(60, 72, 88, 0.08);
   overflow: hidden;
   margin: 2.5rem auto 0 auto;
-  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  font-family: 'Montserrat', 'Inter', 'Segoe UI', Arial, sans-serif;
   font-size: 1.08rem;
   letter-spacing: 0.01em;
 }
@@ -26,7 +26,7 @@
 .table th {
   background: linear-gradient(90deg, #f8fafc 60%, #f1f5f9 100%);
   font-family: 'Montserrat', 'Inter', 'Segoe UI', Arial, sans-serif;
-  font-weight: 800;
+  font-weight: 400;
   color: #1e293b;
   border-bottom: 2px solid #e0e7ef;
   text-transform: uppercase;
@@ -69,31 +69,35 @@
   gap: 0.6em;
 }
 
+  
 .statusCompleted {
   display: inline-block;
-  width: 0.9em;
-  height: 0.9em;
-  border-radius: 50%;
+  width: 0.32em;
+  height: 1.5em;
+  border-radius: 6px;
   background: #22c55e;
-  box-shadow: 0 0 0 2px #e0fbe6;
+  box-shadow: 0 0 0 1.5px #e0fbe6;
+  margin-right: 0.3em;
 }
 
 .statusInProgress {
   display: inline-block;
-  width: 0.9em;
-  height: 0.9em;
-  border-radius: 50%;
+  width: 0.32em;
+  height: 1.5em;
+  border-radius: 6px;
   background: #facc15;
-  box-shadow: 0 0 0 2px #fef9c3;
+  box-shadow: 0 0 0 1.5px #fef9c3;
+  margin-right: 0.3em;
 }
 
 .statusPending {
   display: inline-block;
-  width: 0.9em;
-  height: 0.9em;
-  border-radius: 50%;
+  width: 0.32em;
+  height: 1.5em;
+  border-radius: 6px;
   background: #cbd5e1;
-  box-shadow: 0 0 0 2px #f1f5f9;
+  box-shadow: 0 0 0 1.5px #f1f5f9;
+  margin-right: 0.3em;
 }
 
 .table th:first-child, .table td:first-child {

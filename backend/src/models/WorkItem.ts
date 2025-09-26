@@ -6,4 +6,5 @@ export interface WorkItem {
   dateReceived: string; // ISO date string
   workType: string;
   status: WorkItemStatus;
+  product: 'ISA' | 'SIPP';
 }
